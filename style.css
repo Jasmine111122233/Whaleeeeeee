@@ -1,0 +1,172 @@
+body{
+    background-color: lightblue;
+    
+
+}
+
+h1{
+    color:blue;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+    padding:0 ;
+    text-align: center;
+
+
+   
+  }
+
+h2{
+    color:rgb(75, 167, 216);
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    padding:0;
+    position:static;
+    text-align: center;
+   
+
+  }
+
+title:hover {
+ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serifx;
+}
+
+.main-img{
+    width:200px;
+    display: block;
+    margin:auto;
+    padding:0;
+    position:absolute;
+    top: 40%;
+    left: 50%; 
+    transform: translate(-50%, -50%);
+    transition: all 3s;
+}
+
+.sweet{
+    position:absolute;
+    text-align: center;
+    width: 600px;
+    top: 70%;
+    left:50%;
+    transform: translate(-50%, -50%);
+   
+    margin:auto;
+    
+  
+   
+}
+
+.help-button{
+    color:white;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    border:1px solid white;
+    border-radius:10px;
+    padding:10px;
+    z-index:100;
+
+
+
+
+}
+
+.help-button:hover{
+    background-color: green;
+    color: blanchedalmond;
+    cursor:pointer;
+    
+}
+
+.help-dialog{
+    background-color:blue;
+
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform:translate(-50%,50%);
+    display:none;
+
+}
+.show{
+    display: block;
+}
+
+.whale{ 
+    position: absolute;
+    width: 200px;
+    height: auto;
+    top: 50px;
+    left:50px;
+    z-index: 200;
+    transition: all 3s;
+
+}
+
+
+
+.whale1{ 
+    position: absolute;
+    width: 260px;
+    top: 25%;
+    left: 70%;
+    transform: rotate(8deg);
+    transition: all 3s;
+}
+
+.whale2{ 
+    position: absolute; 
+    width: 200px;
+    top: 80%;
+    left: 15%;
+    transform: rotate(-15deg);
+    transition: all 3s;
+}
+
+.whale3{ 
+    position: absolute;
+    width: 300px;
+    top: 75%;
+    left: 60%;
+    transform: rotate(12deg);
+    transition: all 3s;
+}
+
+.whale4{ 
+    position: absolute;
+    width: 250px;
+    top: 40%;
+    left: 20%;
+    transform: rotate(-6deg);
+    transition: all 3s;
+}
+
+.whale5{ 
+    position: absolute;
+    width: 250px;
+    top: 10%;
+    left: 60%;
+    transform: rotate(5deg);
+    transition: all 3s;
+}
+
+
+
+.background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  
+    background-image: url("image/Background.JPG");
+    background-size: cover;
+    background-position: center;
+  
+    z-index: -1;
+}
